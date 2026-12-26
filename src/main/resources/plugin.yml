@@ -1,0 +1,23 @@
+name: UniverseCore
+description: Plugin principal du serveur.
+version: '1.0.0'
+
+main: com.lele14.universe.UniverseCore
+api-version: '26.4.1'
+load: POSTWORLD
+
+authors: [LeLe14]
+
+commands:
+  universecore:
+    description: Commande principale du plugin.
+    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    aliases: [ uc ]
+    permission: universe.commands.main
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+
+
+permissions:
+  universe.commands.main:
+    description: Commande /universecore
+    default: op
