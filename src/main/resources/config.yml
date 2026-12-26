@@ -4,6 +4,7 @@
 
 # NOTES : {player} = pseudo du joueur
 
+
 # 1. Message de Connexion / Déconnexion. Permet de modifier ou supprimer de façon facultative les messages de connexions / déconnexion des joueurs sur le serveur.
 connection-messages:
   join-message: "<#FFFF55>{player} a rejoint la partie</#FFFF55>"
