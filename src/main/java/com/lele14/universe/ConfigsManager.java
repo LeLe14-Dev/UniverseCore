@@ -43,4 +43,7 @@ public class ConfigsManager {
     }
 
     public FileConfiguration getConfigsFile() { return this.configsFile; }
+
+    public List<String> getOpenedTags() { return this.openedTags; }
+    public List<String> getClosedTags() { return this.closedTags; }
 }
