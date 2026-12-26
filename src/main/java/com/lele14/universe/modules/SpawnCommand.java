@@ -78,6 +78,7 @@ public class SpawnCommand implements CommandExecutor {
                     if (playerLocation != p.getLocation()) {
 
                         p.sendMessage(UtilsManager.format("<#f22222>✘ Vous avez bougé ! Téléportation annulée."));
+                        cancel();
                         return;
                     }
 
