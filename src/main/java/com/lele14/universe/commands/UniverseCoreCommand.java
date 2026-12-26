@@ -49,7 +49,7 @@ public class UniverseCoreCommand implements CommandExecutor, TabCompleter {
     @Override
     public @Nullable List<String> onTabComplete(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, @NotNull String @NotNull [] args) {
 
-        List<String> tab = List.of("reload");
+        List<String> tab = List.of("reload", "help");
 
         if (args.length == 1) {
 
