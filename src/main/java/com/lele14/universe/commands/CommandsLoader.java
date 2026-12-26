@@ -14,6 +14,7 @@ public class CommandsLoader {
     public void registerAllCommands() {
 
         plugin.getCommand("universecore").setExecutor(new UniverseCoreCommand(plugin.getConfigsManager()));
+        plugin.getCommand("universecore").setTabCompleter(new UniverseCoreCommand(plugin.getConfigsManager()));
 
     }
 }
