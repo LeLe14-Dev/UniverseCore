@@ -30,16 +30,4 @@ public class UtilsManager {
 
         return result;
     }
-
-    // Convertisseur en balise MiniMessage
-
-    public static String getOpenedTag(String color) {
-
-        return "<" + color + ">";
-    }
-
-    public static String getClosedTag(String color) {
-
-        return "</" + color + ">";
-    }
 }
