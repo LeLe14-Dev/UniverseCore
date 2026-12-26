@@ -1,6 +1,5 @@
 package com.lele14.universe;
 
-import com.lele14.universe.commands.CommandsLoader;
 import com.lele14.universe.utils.UtilsManager;
 import org.bukkit.plugin.java.JavaPlugin;
 

@@ -1,6 +1,6 @@
-package com.lele14.universe.commands;
+package com.lele14.universe;
 
-import com.lele14.universe.UniverseCore;
+import com.lele14.universe.commands.UniverseCoreCommand;
 
 public class CommandsLoader {
 
