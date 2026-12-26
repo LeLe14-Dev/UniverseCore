@@ -32,6 +32,15 @@ public class UniverseCoreCommand implements CommandExecutor, TabCompleter {
             return true;
         }
 
+        if (args[0].equalsIgnoreCase("info") && args.length == 1) {
+
+            sender.sendMessage("§6§lUniverseCore - Informations");
+            sender.sendMessage("§5§lDescription : §r§dPlugin principal du serveur.");
+            sender.sendMessage("§5§lAuteur : §r§dLeLe14");
+            sender.sendMessage("§5§lVersion : §r§d1.0.0");
+            return true;
+        }
+
         sender.sendMessage(UtilsManager.format("<#f22222>✘ La commande n'a pas été correctement saisie !</#f22222>"));
 
         return true;
