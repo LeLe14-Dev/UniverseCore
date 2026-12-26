@@ -1,5 +1,14 @@
 # UniverseCore Official Configuration
 
+
+# Messages de connexion / déconnexion des joueurs. ("" = aucun message)
+connection-messages:
+  join-message: "<#FFFF55>{player} a rejoint la partie</#FFFF55>" # Docs: {player} = Pseudo du joueur
+  join-enabled: true
+
+  quit-message: "<#FFFF55>{player} a quitté la partie</#FFFF55>" # Docs: {player} = Pseudo du joueur
+  quit-enabled: true
+
 # Message de bienvenue pour les nouveaux joueurs.
 welcome-message:
   enabled: true
