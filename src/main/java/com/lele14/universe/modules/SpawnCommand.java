@@ -62,6 +62,7 @@ public class SpawnCommand implements CommandExecutor {
             new BukkitRunnable() {
 
                 private int seconds = 3;
+                private final Location playerLocation = p.getLocation();
 
                 @Override
                 public void run() {
@@ -71,6 +72,12 @@ public class SpawnCommand implements CommandExecutor {
                         p.sendMessage(UtilsManager.format("<#d2d9d9>➤ Téléportation en cours !"));
                         p.teleport(location);
                         cancel();
+                        return;
+                    }
+
+                    if (playerLocation != p.getLocation()) {
+
+                        p.sendMessage(UtilsManager.format("<#f22222>✘ Vous avez bougé ! Téléportation annulée."));
                         return;
                     }
 
