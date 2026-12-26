@@ -23,8 +23,8 @@ public class ConfigsManager {
     public void loadConfigs() {
 
         plugin.saveDefaultConfig();
-        reloadConfigs();
         this.configsFile = plugin.getConfig();
+        reloadConfigs();
     }
 
     public void reloadConfigs() {
