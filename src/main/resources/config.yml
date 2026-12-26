@@ -9,3 +9,5 @@ spawn:
   enabled: true
   location: [ 0, 0, 0 ]
   world: "world"
+
+  no-mouvement: true # Si le paramètre est sur 'true', vous ne pourrez plus bouger lors de la tp.
