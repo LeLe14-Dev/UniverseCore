@@ -1,12 +1,12 @@
 package com.lele14.universe;
 
+import com.lele14.universe.commands.UniverseCoreCommand;
 import com.lele14.universe.utils.UtilsManager;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class UniverseCore extends JavaPlugin {
 
     private ConfigsManager configsManager;
-    private CommandsLoader commandsLoader;
     private ModulesLoader modulesLoader;
 
     @Override
@@ -17,8 +17,8 @@ public final class UniverseCore extends JavaPlugin {
         this.configsManager = new ConfigsManager(this);
         configsManager.loadConfigs();
 
-        this.commandsLoader = new CommandsLoader(this);
-        commandsLoader.registerAllCommands();
+        getCommand("universecore").setExecutor(new UniverseCoreCommand(configsManager));
+        getCommand("universecore").setTabCompleter(new UniverseCoreCommand(configsManager));
 
         this.modulesLoader = new ModulesLoader(this);
         modulesLoader.registerModules();
@@ -34,5 +34,4 @@ public final class UniverseCore extends JavaPlugin {
     }
 
     public ConfigsManager getConfigsManager() { return this.configsManager; }
-    public CommandsLoader getCommandsLoader() { return this.commandsLoader; }
 }
