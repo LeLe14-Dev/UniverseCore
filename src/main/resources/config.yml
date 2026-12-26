@@ -1,23 +1,28 @@
-# UniverseCore Official Configuration
+# |-------------------------------------|
+# | UniverseCore Official Configuration |
+# |-------------------------------------|
 
+# NOTES : {player} = pseudo du joueur
 
-# Messages de connexion / déconnexion des joueurs. ("" = aucun message)
+# 1. Message de Connexion / Déconnexion. Permet de modifier ou supprimer de façon facultative les messages de connexions / déconnexion des joueurs sur le serveur.
 connection-messages:
-  join-message: "<#FFFF55>{player} a rejoint la partie</#FFFF55>" # Docs: {player} = Pseudo du joueur
+  join-message: "<#FFFF55>{player} a rejoint la partie</#FFFF55>"
   join-enabled: true
 
-  quit-message: "<#FFFF55>{player} a quitté la partie</#FFFF55>" # Docs: {player} = Pseudo du joueur
+  quit-message: "<#FFFF55>{player} a quitté la partie</#FFFF55>"
   quit-enabled: true
 
-# Message de bienvenue pour les nouveaux joueurs.
+
+# 2. Message de Bienvenue. Permet d'afficher un message de bienvenue customisable aux nouveaux joueurs de votre serveur.
 welcome-message:
   enabled: true
-  message: "<#50c7c7>Bienvenue {player} sur le serveur !</#50c7c7>" # Docs: {player} = Pseudo du joueur
+  message: "<#50c7c7>Bienvenue {player} sur le serveur !</#50c7c7>"
 
-# Commande '/spawn'. Elle permet de se téléporter au spawn du serveur.
+
+# 3. Commande /spawn. Permet aux joueurs de se téléporter au spawn du serveur. Option faculatative.
 spawn:
   enabled: true
   location: [ 0, 0, 0 ]
   world: "world"
 
-  no-mouvement: true # Si le paramètre est sur 'true', vous ne pourrez plus bouger lors de la tp.
+  no-mouvement: true
