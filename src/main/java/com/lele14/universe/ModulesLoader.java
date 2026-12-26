@@ -2,6 +2,7 @@ package com.lele14.universe;
 
 import com.lele14.universe.modules.SpawnCommand;
 import com.lele14.universe.modules.WelcomeMessageListener;
+import com.lele14.universe.modules.guis.*;
 
 public class ModulesLoader {
 
@@ -19,5 +20,13 @@ public class ModulesLoader {
 
         // 2. Spawn Command
         plugin.getCommand("spawn").setExecutor(new SpawnCommand(plugin.getConfigsManager(), plugin));
+
+        // 3. GUIs Commands
+        plugin.getCommand("craft").setExecutor(new CraftCommand());
+        plugin.getCommand("furnace").setExecutor(new FurnaceCommand());
+        plugin.getCommand("enderchest").setExecutor(new EnderChestCommand());
+        plugin.getCommand("anvil").setExecutor(new AnvilCommand());
+        plugin.getCommand("grindstone").setExecutor(new GrindStoneCommand());
+        plugin.getCommand("stonecutter").setExecutor(new StoneCuterCommand());
     }
 }
