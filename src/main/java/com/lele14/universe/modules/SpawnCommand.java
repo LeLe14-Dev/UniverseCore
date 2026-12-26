@@ -69,6 +69,7 @@ public class SpawnCommand implements CommandExecutor {
                     if (seconds == 0) {
 
                         p.sendMessage(UtilsManager.format("<#d2d9d9>➤ Téléportation en cours !"));
+                        p.teleport(location);
                         cancel();
                         return;
                     }
