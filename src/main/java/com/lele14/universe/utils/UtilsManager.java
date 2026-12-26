@@ -1,5 +1,6 @@
 package com.lele14.universe.utils;
 
+import com.lele14.universe.ConfigsManager;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.jetbrains.annotations.NotNull;
@@ -28,5 +29,17 @@ public class UtilsManager {
         }
 
         return result;
+    }
+
+    // Convertisseur en balise MiniMessage
+
+    public static String getOpenedTag(String color) {
+
+        return "<" + color + ">";
+    }
+
+    public static String getClosedTag(String color) {
+
+        return "</" + color + ">";
     }
 }
