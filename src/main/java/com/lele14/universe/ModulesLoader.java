@@ -18,6 +18,6 @@ public class ModulesLoader {
         plugin.getServer().getPluginManager().registerEvents(new WelcomeMessageListener(plugin.getConfigsManager()), plugin);
 
         // 2. Spawn Command
-        plugin.getCommand("spawn").setExecutor(new SpawnCommand(plugin.getConfigsManager(), plugin);
+        plugin.getCommand("spawn").setExecutor(new SpawnCommand(plugin.getConfigsManager(), plugin));
     }
 }
