@@ -15,7 +15,5 @@ public class ModulesLoader {
 
         // 1. Welcome-Message
         plugin.getServer().getPluginManager().registerEvents(new WelcomeMessageListener(plugin.getConfigsManager()), plugin);
-
-
     }
 }

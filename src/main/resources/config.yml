@@ -1,1 +1,5 @@
 # UniverseCore Official Configuration
+
+welcome-message:
+  enabled: true
+  message: "<#50c7c7>Bienvenue {player} sur le serveur !</#50c7c7>" # Docs: {player} = Pseudo du joueur
