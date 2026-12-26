@@ -7,6 +7,7 @@ public final class UniverseCore extends JavaPlugin {
 
     private ConfigsManager configsManager;
     private CommandsLoader commandsLoader;
+    private ModulesLoader modulesLoader;
 
     @Override
     public void onEnable() {
@@ -18,6 +19,9 @@ public final class UniverseCore extends JavaPlugin {
 
         this.commandsLoader = new CommandsLoader(this);
         commandsLoader.registerAllCommands();
+
+        this.modulesLoader = new ModulesLoader(this);
+        modulesLoader.registerModules();
 
         getComponentLogger().info(UtilsManager.format("<#78f09a>UniverseCore a terminé de démarrer !</#78f09a>"));
 
