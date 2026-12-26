@@ -2,7 +2,6 @@ package com.lele14.universe.commands;
 
 import com.lele14.universe.ConfigsManager;
 import com.lele14.universe.utils.UtilsManager;
-import jdk.jshell.execution.Util;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
@@ -25,18 +24,15 @@ public class UniverseCoreCommand implements CommandExecutor, TabCompleter {
     @Override
     public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, @NotNull String @NotNull [] args) {
 
-        List<String> openedTags = configsManager.getOpenedTags();
-        List<String> closedTags = configsManager.getClosedTags();
-
 
         if (args[0].equalsIgnoreCase("reload") && args.length == 1) {
 
             configsManager.reloadConfigs();
-            sender.sendMessage(UtilsManager.format(openedTags.getFirst() + "✔ La configuration a été rechargée !" + closedTags.getFirst()));
+            sender.sendMessage(UtilsManager.format("<#78f09a>✔ La configuration a été rechargée !</#78f09a>"));
             return true;
         }
 
-        sender.sendMessage(UtilsManager.format(openedTags.get(1) + "✘ La commande n'a pas été correctement saisie !" + closedTags.get(1)));
+        sender.sendMessage(UtilsManager.format("<#f22222>✘ La commande n'a pas été correctement saisie !</#f22222>"));
 
         return true;
     }
