@@ -74,6 +74,7 @@ public class SpawnCommand implements CommandExecutor {
                     }
 
                     p.sendMessage(UtilsManager.format("<#d2d9d9>➤ Téléportation dans " + seconds + "s."));
+                    seconds--;
                 }
             }.runTaskTimer(plugin, 0L, 20L);
 
