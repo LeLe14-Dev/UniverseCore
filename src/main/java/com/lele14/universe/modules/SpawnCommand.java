@@ -1,0 +1,87 @@
+package com.lele14.universe.modules;
+
+import com.lele14.universe.ConfigsManager;
+import com.lele14.universe.UniverseCore;
+import com.lele14.universe.utils.UtilsManager;
+import org.bukkit.Bukkit;
+import org.bukkit.Location;
+import org.bukkit.World;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandExecutor;
+import org.bukkit.command.CommandSender;
+import org.bukkit.entity.Player;
+import org.bukkit.scheduler.BukkitRunnable;
+import org.jetbrains.annotations.NotNull;
+
+import java.util.List;
+
+public class SpawnCommand implements CommandExecutor {
+
+    private final ConfigsManager configsManager;
+    private final UniverseCore plugin;
+
+    public SpawnCommand(ConfigsManager configsManager, UniverseCore plugin) {
+
+        this.configsManager = configsManager;
+        this.plugin = plugin;
+    }
+
+    @Override
+    public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, @NotNull String @NotNull [] args) {
+
+        if (!configsManager.getConfigsFile().getBoolean("spawn.enabled")) {
+
+            sender.sendMessage(UtilsManager.format("<#f22222>✘ Cette commande a été désactivée !</#f22222>"));
+            return true;
+        }
+
+        if (args.length == 0) {
+
+            if (!(sender instanceof Player p)) {
+
+                sender.sendMessage(UtilsManager.format("<#f22222>✘ Cette commande n'est utilisable seulement par un joueur !</#f22222>"));
+                return true;
+            }
+
+
+
+            List<Integer> coordinates = configsManager.getConfigsFile().getIntegerList("spawn.location");
+            String worldName = configsManager.getConfigsFile().getString("spawn.world");
+
+            World world = Bukkit.getWorld(worldName);
+            if (world == null) {
+
+                sender.sendMessage(UtilsManager.format("<#f22222>✘ Une erreur interne liée à la configuration de la commande est survenue !<#f22222>"));
+                return true;
+            }
+
+            Location location = new Location(world, coordinates.getFirst(), coordinates.get(1), coordinates.get(2));
+
+            // Téléportation
+
+            new BukkitRunnable() {
+
+                private int seconds = 3;
+
+                @Override
+                public void run() {
+
+                    if (seconds == 0) {
+
+                        p.sendMessage(UtilsManager.format("<#d2d9d9>➤ Téléportation en cours !"));
+                        cancel();
+                        return;
+                    }
+
+                    p.sendMessage(UtilsManager.format("<#d2d9d9>➤ Téléportation dans " + seconds + "s."));
+                }
+            }.runTaskTimer(plugin, 0L, 20L);
+
+            return true;
+        }
+
+        sender.sendMessage(UtilsManager.format("<#f22222>✘ La commande n'a pas été correctement saisie !</#f22222>"));
+
+        return true;
+    }
+}

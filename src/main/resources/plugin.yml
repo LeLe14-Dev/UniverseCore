@@ -16,8 +16,18 @@ commands:
     permission: universe.commands.main
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
+  spawn:
+    description: Se téléporter au spawn du serveur
+    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    permission: universe.commands.spawn
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+
 
 permissions:
   universe.commands.main:
     description: Commande /universecore
     default: op
+
+  universe.commands.spawn:
+    description: Commande /spawn
+    default: true
