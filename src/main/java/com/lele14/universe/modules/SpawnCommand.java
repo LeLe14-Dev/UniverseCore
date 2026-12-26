@@ -48,13 +48,13 @@ public class SpawnCommand implements CommandExecutor {
             List<Integer> coordinates = configsManager.getConfigsFile().getIntegerList("spawn.location");
             String worldName = configsManager.getConfigsFile().getString("spawn.world");
 
-            World world = Bukkit.getWorld(worldName);
-            if (world == null) {
+            if (worldName == null) {
 
                 sender.sendMessage(UtilsManager.format("<#f22222>✘ Une erreur interne liée à la configuration de la commande est survenue !<#f22222>"));
                 return true;
             }
 
+            World world = Bukkit.getWorld(worldName);
             Location location = new Location(world, coordinates.getFirst(), coordinates.get(1), coordinates.get(2));
 
             // Téléportation
@@ -62,7 +62,7 @@ public class SpawnCommand implements CommandExecutor {
             new BukkitRunnable() {
 
                 private int seconds = 3;
-                private final Location playerLocation = p.getLocation();
+                private final Location playerLocation = p.getLocation().toBlockLocation();
 
                 @Override
                 public void run() {
@@ -75,7 +75,7 @@ public class SpawnCommand implements CommandExecutor {
                         return;
                     }
 
-                    if (playerLocation != p.getLocation()) {
+                    if (!(p.getLocation().toBlockLocation() == playerLocation)) {
 
                         p.sendMessage(UtilsManager.format("<#f22222>✘ Vous avez bougé ! Téléportation annulée."));
                         cancel();
