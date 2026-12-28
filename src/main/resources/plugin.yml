@@ -58,6 +58,16 @@ commands:
     aliases: [ sc, cutter ]
     permission: universe.commands.stonecutter
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  heal:
+    description: Remplir sa barre de points de vie
+    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    permission: universe.commands.heal
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  feed:
+    description: Remplir sa barre de nourriture
+    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    permission: universe.commands.feed
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
 
 permissions:
@@ -89,4 +99,10 @@ permissions:
     default: op
   universe.commands.stonecutter:
     description: Commande /stonecutter
+    default: op
+  universe.commands.heal:
+    description: Commande /heal
+    default: op
+  universe.commands.feed:
+    description: Commande /feed
     default: op

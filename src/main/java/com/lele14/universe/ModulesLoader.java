@@ -4,6 +4,8 @@ import com.lele14.universe.modules.ConnectionListener;
 import com.lele14.universe.modules.SpawnCommand;
 import com.lele14.universe.modules.WelcomeMessageListener;
 import com.lele14.universe.modules.guis.*;
+import com.lele14.universe.modules.utils.FeedCommand;
+import com.lele14.universe.modules.utils.HealCommand;
 
 public class ModulesLoader {
 
@@ -29,6 +31,9 @@ public class ModulesLoader {
         plugin.getCommand("anvil").setExecutor(new AnvilCommand());
         plugin.getCommand("grindstone").setExecutor(new GrindStoneCommand());
         plugin.getCommand("stonecutter").setExecutor(new StoneCuterCommand());
+
+        plugin.getCommand("heal").setExecutor(new HealCommand());
+        plugin.getCommand("feed").setExecutor(new FeedCommand());
 
         // 4. Modification du message de connexion / déconnexion
         plugin.getServer().getPluginManager().registerEvents(new ConnectionListener(plugin.getConfigsManager()), plugin);
