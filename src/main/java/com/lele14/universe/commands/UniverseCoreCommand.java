@@ -25,14 +25,14 @@ public class UniverseCoreCommand implements CommandExecutor, TabCompleter {
     public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, @NotNull String @NotNull [] args) {
 
 
-        if (args[0].equalsIgnoreCase("reload") && args.length == 1) {
+        if (args.length == 1 && args[0].equalsIgnoreCase("reload")) {
 
             configsManager.reloadConfigs();
             sender.sendMessage(UtilsManager.format("<#78f09a>✔ La configuration a été rechargée !</#78f09a>"));
             return true;
         }
 
-        if (args[0].equalsIgnoreCase("info") && args.length == 1) {
+        if (args.length == 1 && args[0].equalsIgnoreCase("info")) {
 
             sender.sendMessage("§6§lUniverseCore - Informations");
             sender.sendMessage("§5§lDescription : §r§dPlugin principal du serveur.");
@@ -57,7 +57,7 @@ public class UniverseCoreCommand implements CommandExecutor, TabCompleter {
 
             for (String element : tab) {
 
-                if (element.toLowerCase().startsWith(args[0])) {
+                if (element.toLowerCase().startsWith(args[0].toLowerCase())) {
 
                     currentTab.add(element);
                 }
