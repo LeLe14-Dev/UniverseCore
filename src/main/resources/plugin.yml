@@ -6,6 +6,8 @@ main: com.lele14.universe.UniverseCore
 api-version: '26.4.1'
 load: POSTWORLD
 
+softdepend: [ PlaceholderAPI, ItemsAdder ]
+
 authors: [LeLe14]
 
 commands:
@@ -69,6 +71,12 @@ commands:
     permission: universe.commands.feed
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
+  trash:
+    description: Ouvrir la poubelle
+    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    permission: universe.commands.trash
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+
 
 permissions:
   universe.commands.main:
@@ -112,3 +120,7 @@ permissions:
   universe.commands.feed.bypass:
     description: Ignore le cooldown de la commande /feed.
     default: op
+
+  universe.commands.trash:
+    description: Commande /trash
+    default: true

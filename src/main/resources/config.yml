@@ -36,3 +36,7 @@ heal:
 feed:
   enabled: true
   cooldown: 300
+trash:
+  enabled: true
+  inventory-name: "Poubelle"
+  size: 6

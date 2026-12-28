@@ -4,8 +4,10 @@ import com.lele14.universe.modules.ConnectionListener;
 import com.lele14.universe.modules.SpawnCommand;
 import com.lele14.universe.modules.WelcomeMessageListener;
 import com.lele14.universe.modules.guis.*;
+import com.lele14.universe.modules.trash.TrashInventory;
 import com.lele14.universe.modules.utils.FeedCommand;
 import com.lele14.universe.modules.utils.HealCommand;
+import com.lele14.universe.modules.trash.TrashCommand;
 
 public class ModulesLoader {
 
@@ -34,6 +36,10 @@ public class ModulesLoader {
 
         plugin.getCommand("heal").setExecutor(new HealCommand(plugin.getConfigsManager()));
         plugin.getCommand("feed").setExecutor(new FeedCommand(plugin.getConfigsManager()));
+
+        TrashInventory trashInventory = new TrashInventory();
+        plugin.getCommand("trash").setExecutor(new TrashCommand(plugin.getConfigsManager(), trashInventory));
+        plugin.getServer().getPluginManager().registerEvents(trashInventory, plugin);
 
         // 4. Modification du message de connexion / déconnexion
         plugin.getServer().getPluginManager().registerEvents(new ConnectionListener(plugin.getConfigsManager()), plugin);
