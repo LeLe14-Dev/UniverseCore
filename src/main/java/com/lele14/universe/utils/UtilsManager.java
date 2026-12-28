@@ -30,4 +30,27 @@ public class UtilsManager {
 
         return result;
     }
+
+    // Adaptateur de temps
+
+    public static String getStringTime(long seconds) {
+
+        if (seconds < 60) {
+
+            return seconds + "s";
+
+        } else if (seconds < 3600) {
+            
+            return seconds / 60 + "m";
+
+        } else if (seconds < 86400) {
+
+            return seconds / 3600 + "h";
+
+        }
+        else {
+
+            return seconds / 86400 + "j";
+        }
+    }
 }

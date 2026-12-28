@@ -103,6 +103,12 @@ permissions:
   universe.commands.heal:
     description: Commande /heal
     default: op
+  universe.commands.heal.bypass:
+    description: Ignorer le cooldown de la commande /heal
+    default: op
   universe.commands.feed:
     description: Commande /feed
+    default: op
+  universe.commands.feed.bypass:
+    description: Ignore le cooldown de la commande /feed.
     default: op

@@ -28,3 +28,11 @@ spawn:
 
   cooldown: 3
   no-mouvement: true
+
+# 4. Commands utilitaires. Vous pouvez définir un cooldown (en secondes), et vous pouvez activer / désactivé ces commandes.
+heal:
+  enabled: true
+  cooldown: 300
+feed:
+  enabled: true
+  cooldown: 300

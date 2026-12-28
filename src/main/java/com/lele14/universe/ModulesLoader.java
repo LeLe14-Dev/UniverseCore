@@ -32,8 +32,8 @@ public class ModulesLoader {
         plugin.getCommand("grindstone").setExecutor(new GrindStoneCommand());
         plugin.getCommand("stonecutter").setExecutor(new StoneCuterCommand());
 
-        plugin.getCommand("heal").setExecutor(new HealCommand());
-        plugin.getCommand("feed").setExecutor(new FeedCommand());
+        plugin.getCommand("heal").setExecutor(new HealCommand(plugin.getConfigsManager()));
+        plugin.getCommand("feed").setExecutor(new FeedCommand(plugin.getConfigsManager()));
 
         // 4. Modification du message de connexion / déconnexion
         plugin.getServer().getPluginManager().registerEvents(new ConnectionListener(plugin.getConfigsManager()), plugin);
