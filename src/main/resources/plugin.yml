@@ -68,6 +68,9 @@ permissions:
   universe.commands.spawn:
     description: Commande /spawn
     default: true
+  universe.commands.spawn.bypass:
+    description: Ignore le cooldown de la commande /spawn
+    default: op
 
   universe.commands.craft:
     description: Commande /craft

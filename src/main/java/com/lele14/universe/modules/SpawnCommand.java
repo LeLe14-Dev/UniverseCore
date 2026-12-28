@@ -57,15 +57,34 @@ public class SpawnCommand implements CommandExecutor {
             World world = Bukkit.getWorld(worldName);
             Location location = new Location(world, coordinates.getFirst(), coordinates.get(1), coordinates.get(2));
 
+            if (world == null) {
+
+                sender.sendMessage(UtilsManager.format("<#f22222>✘ Une erreur interne liée à la configuration de la commande est survenue !<#f22222>"));
+                return true;
+            }
+
             // Téléportation
+
+            if (p.hasPermission("universe.commands.spawn.bypass")){
+
+                p.sendMessage(UtilsManager.format("<#d2d9d9>➤ Téléportation en cours !"));
+                p.teleport(location);
+                return true;
+            }
 
             new BukkitRunnable() {
 
-                private int seconds = 3;
+                private int seconds = configsManager.getConfigsFile().getInt("spawn.cooldown");
                 private final Location playerLocation = p.getLocation().toBlockLocation();
 
                 @Override
                 public void run() {
+
+                    if (!p.isOnline()) {
+
+                        cancel();
+                        return;
+                    }
 
                     if (seconds == 0) {
 
