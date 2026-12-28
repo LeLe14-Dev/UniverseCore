@@ -23,19 +23,19 @@ commands:
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
   craft:
-    description: Ouvrir la table de craft
+    description: Ouvrir un établi
     usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
     aliases: [ wb, workbench ]
     permission: universe.commands.craft
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   furnace:
-    description: Ouvrir le four
+    description: Ouvrir un four
     usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
     aliases: [ smelt ]
     permission: universe.commands.furnace
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   enderchest:
-    description: Ouvrir son ender chest
+    description: Ouvrir son coffre de l'ender
     usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
     aliases: [ ec, echest, ender ]
     permission: universe.commands.enderchest
@@ -47,13 +47,13 @@ commands:
     permission: universe.commands.anvil
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   grindstone:
-    description: Ouvrir la meule
+    description: Ouvrir une meule
     usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
     aliases: [ gs, grind ]
     permission: universe.commands.grindstone
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   stonecutter:
-    description: Ouvrir le tailleur de pierre
+    description: Ouvrir un tailleur de pierre
     usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
     aliases: [ sc, cutter ]
     permission: universe.commands.stonecutter
