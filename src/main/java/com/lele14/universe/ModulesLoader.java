@@ -4,6 +4,10 @@ import com.lele14.universe.modules.ConnectionListener;
 import com.lele14.universe.modules.SpawnCommand;
 import com.lele14.universe.modules.WelcomeMessageListener;
 import com.lele14.universe.modules.guis.*;
+import com.lele14.universe.modules.teleportation.TeleportationManager;
+import com.lele14.universe.modules.teleportation.commands.TpaAccept;
+import com.lele14.universe.modules.teleportation.commands.TpaCommand;
+import com.lele14.universe.modules.teleportation.commands.TpaHereCommand;
 import com.lele14.universe.modules.trash.TrashInventory;
 import com.lele14.universe.modules.utils.FeedCommand;
 import com.lele14.universe.modules.utils.HealCommand;
@@ -43,5 +47,18 @@ public class ModulesLoader {
 
         // 4. Modification du message de connexion / déconnexion
         plugin.getServer().getPluginManager().registerEvents(new ConnectionListener(plugin.getConfigsManager()), plugin);
+
+        // 5. Téléportation
+        TeleportationManager teleportationManager = new TeleportationManager(plugin, plugin.getConfigsManager());
+        teleportationManager.startChecker();
+        plugin.getServer().getPluginManager().registerEvents(teleportationManager, plugin);
+
+        plugin.getCommand("tpa").setExecutor(new TpaCommand(plugin.getConfigsManager(), teleportationManager));
+        plugin.getCommand("tpa").setTabCompleter(new TpaCommand(plugin.getConfigsManager(), teleportationManager));
+
+        plugin.getCommand("tpahere").setExecutor(new TpaHereCommand(plugin.getConfigsManager(), teleportationManager));
+        plugin.getCommand("tpahere").setTabCompleter(new TpaHereCommand(plugin.getConfigsManager(), teleportationManager));
+
+        plugin.getCommand("tpaaccept").setExecutor(new TpaAccept(plugin, plugin.getConfigsManager(), teleportationManager));
     }
 }
