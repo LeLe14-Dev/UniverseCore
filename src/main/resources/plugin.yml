@@ -13,67 +13,67 @@ authors: [LeLe14]
 commands:
   universecore:
     description: Commande principale du plugin.
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ uc ]
     permission: universe.commands.main
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
   spawn:
     description: Se téléporter au spawn du serveur
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     permission: universe.commands.spawn
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
   craft:
     description: Ouvrir un établi
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ wb, workbench ]
     permission: universe.commands.craft
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   furnace:
     description: Ouvrir un four
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ smelt ]
     permission: universe.commands.furnace
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   enderchest:
     description: Ouvrir son coffre de l'ender
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ ec, echest, ender ]
     permission: universe.commands.enderchest
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   anvil:
     description: Ouvrir une enclume
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ av ]
     permission: universe.commands.anvil
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   grindstone:
     description: Ouvrir une meule
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ gs, grind ]
     permission: universe.commands.grindstone
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   stonecutter:
     description: Ouvrir un tailleur de pierre
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     aliases: [ sc, cutter ]
     permission: universe.commands.stonecutter
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   heal:
     description: Remplir sa barre de points de vie
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     permission: universe.commands.heal
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
   feed:
     description: Remplir sa barre de nourriture
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     permission: universe.commands.feed
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
   trash:
     description: Ouvrir la poubelle
-    usage: §cUne erreur inconnue est survenue, veuillez contacter le développeur du plugin !
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
     permission: universe.commands.trash
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
