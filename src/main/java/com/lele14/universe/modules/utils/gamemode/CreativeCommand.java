@@ -18,7 +18,7 @@ public class CreativeCommand implements CommandExecutor {
             return true;
         }
 
-        if (args.length == 1) {
+        if (args.length == 0) {
 
             p.setGameMode(GameMode.CREATIVE);
             p.sendMessage(UtilsManager.format("<#78f09a>✔ Vous êtes passez en creatif ! (gm1)</#78f09a>"));

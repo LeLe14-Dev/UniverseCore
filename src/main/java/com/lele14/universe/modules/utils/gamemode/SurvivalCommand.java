@@ -18,7 +18,7 @@ public class SurvivalCommand implements CommandExecutor {
             return true;
         }
 
-        if (args.length == 1) {
+        if (args.length == 0) {
 
             p.setGameMode(GameMode.SURVIVAL);
             p.sendMessage(UtilsManager.format("<#78f09a>✔ Vous êtes passez en survie ! (gm0)</#78f09a>"));

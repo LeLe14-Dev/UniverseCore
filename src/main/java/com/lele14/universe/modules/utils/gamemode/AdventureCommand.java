@@ -18,7 +18,7 @@ public class AdventureCommand implements CommandExecutor {
             return true;
         }
 
-        if (args.length == 1) {
+        if (args.length == 0) {
 
             p.setGameMode(GameMode.ADVENTURE);
             p.sendMessage(UtilsManager.format("<#78f09a>✔ Vous êtes passez en aventure ! (gm3)</#78f09a>"));
