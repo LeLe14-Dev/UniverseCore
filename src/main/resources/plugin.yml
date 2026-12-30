@@ -71,6 +71,31 @@ commands:
     permission: universe.commands.feed
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
+  gamemode0:
+    description: Passer en mode survie
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    aliases: [ gm0, s ]
+    permission: universe.commands.gamemode0
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  gamemode1:
+    description: Passer en mode creatif
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    aliases: [ gm1, c ]
+    permission: universe.commands.gamemode1
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  gamemode2:
+    description: Passer en mode aventure
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    aliases: [ gm2, a ]
+    permission: universe.commands.gamemode2
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  gamemode3:
+    description: Passer en mode spectateur
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    aliases: [ gm3, sp ]
+    permission: universe.commands.gamemode3
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+
   trash:
     description: Ouvrir la poubelle
     usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
@@ -134,6 +159,7 @@ permissions:
   universe.commands.stonecutter:
     description: Commande /stonecutter
     default: op
+
   universe.commands.heal:
     description: Commande /heal
     default: op
@@ -145,6 +171,19 @@ permissions:
     default: op
   universe.commands.feed.bypass:
     description: Ignore le cooldown de la commande /feed.
+    default: op
+
+  universe.commands.gamemode0:
+    description: Commande /gamemode0
+    default: op
+  universe.commands.gamemode1:
+    description: Commande /gamemode1
+    default: op
+  universe.commands.gamemode2:
+    description: Commande /gamemode2
+    default: op
+  universe.commands.gamemode3:
+    description: Commande /gamemode3
     default: op
 
   universe.commands.trash:

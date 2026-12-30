@@ -10,6 +10,11 @@ import com.lele14.universe.modules.trash.TrashInventory;
 import com.lele14.universe.modules.utils.FeedCommand;
 import com.lele14.universe.modules.utils.HealCommand;
 import com.lele14.universe.modules.trash.TrashCommand;
+import com.lele14.universe.modules.utils.gamemode.AdventureCommand;
+import com.lele14.universe.modules.utils.gamemode.CreativeCommand;
+import com.lele14.universe.modules.utils.gamemode.SpectatorCommand;
+import com.lele14.universe.modules.utils.gamemode.SurvivalCommand;
+import org.checkerframework.checker.units.qual.C;
 
 public class ModulesLoader {
 
@@ -36,8 +41,15 @@ public class ModulesLoader {
         plugin.getCommand("grindstone").setExecutor(new GrindStoneCommand());
         plugin.getCommand("stonecutter").setExecutor(new StoneCuterCommand());
 
+        // UTILS
+
         plugin.getCommand("heal").setExecutor(new HealCommand(plugin.getConfigsManager()));
         plugin.getCommand("feed").setExecutor(new FeedCommand(plugin.getConfigsManager()));
+
+        plugin.getCommand("gamemode0").setExecutor(new SurvivalCommand());
+        plugin.getCommand("gamemode1").setExecutor(new CreativeCommand());
+        plugin.getCommand("gamemode2").setExecutor(new AdventureCommand());
+        plugin.getCommand("gamemode3").setExecutor(new SpectatorCommand());
 
         TrashInventory trashInventory = new TrashInventory();
         plugin.getCommand("trash").setExecutor(new TrashCommand(plugin.getConfigsManager(), trashInventory));
