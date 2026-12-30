@@ -52,12 +52,11 @@ public class TeleportationManager implements Listener {
     public void onQuit(PlayerQuitEvent e) {
 
         Player player = e.getPlayer();
-        UUID uuid = player.getUniqueId();
 
         for (int i = requests.size() - 1; i >= 0; i--) {
             TeleportationRequest request = requests.get(i);
 
-            if (request.getSender().equals(uuid) || request.getTarget().equals(uuid)) {
+            if (request.getSender().equals(player) || request.getTarget().equals(player)) {
                 requests.remove(i);
             }
         }

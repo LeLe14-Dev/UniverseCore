@@ -1,5 +1,6 @@
 package com.lele14.universe.modules.teleportation;
 
+import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 
 import java.util.UUID;
@@ -27,12 +28,12 @@ public class TeleportationRequest {
     }
 
 
-    public UUID getSender() {
-        return sender;
+    public Player getSender() {
+        return Bukkit.getPlayer(sender);
     }
 
-    public UUID getTarget() {
-        return target;
+    public Player getTarget() {
+        return Bukkit.getPlayer(target);
     }
 
     public TeleportationType getTeleportationType() {

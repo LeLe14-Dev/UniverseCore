@@ -41,12 +41,10 @@ trash:
   inventory-name: "Poubelle"
   size: 6
 
-# 5. Système de Téléportation. Choisissez quelles commandes seront activée. Choisissez aussi un temps d'expiration pour les demandes de tp.
+# 5. Système de Téléportation. Choisissez quelles commandes seront activée. Choisissez aussi un temps d'expiration (en secondes) pour les demandes de tp.
 teleportation:
-  tpa-enabled: true
-  tpahere-enabled: true
-
-  expiration-time: 300
+  enabled: true
 
   cooldown: 3
+  expiration-time: 300
   no-mouvement: true

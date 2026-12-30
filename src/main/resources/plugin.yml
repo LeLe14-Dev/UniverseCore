@@ -77,6 +77,32 @@ commands:
     permission: universe.commands.trash
     permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
 
+  tpa:
+    description: Envoyer une demande de téléportation a un joueur.
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    permission: universe.commands.tpa
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  tpahere:
+    description: Inviter un joueur à se téléporter à soi.
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    permission: universe.commands.tpahere
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  tpaaccept:
+    description: Accepter une demande / invitation de téléportation.
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    permission: universe.commands.tpaaccept
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  tpadeny:
+    description: Refuser une demande / invitation de téléportation.
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    permission: universe.commands.tpadeny
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+  tpacancel:
+    description: Annuler une demande / invitation de téléportation.
+    usage: §cUne erreur inconnue est survenue, veuillez contacter l'administrateur du serveur !
+    permission: universe.commands.tpacancel
+    permission-message: §c✘ Vous n'avez pas la permission d'utiliser cette commande !
+
 
 permissions:
   universe.commands.main:
@@ -123,4 +149,20 @@ permissions:
 
   universe.commands.trash:
     description: Commande /trash
+    default: true
+
+  universe.commands.tpa:
+    description: Commande /tpa
+    default: true
+  universe.commands.tpahere:
+    description: Commande /tpahere
+    default: true
+  universe.commands.tpaaccept:
+    description: Commande /tpaaccept
+    default: true
+  universe.commands.tpadeny:
+    description: Commande /tpadeny
+    default: true
+  universe.commands.tpacancel:
+    description: Commande /tpacancel
     default: true

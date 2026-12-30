@@ -5,9 +5,7 @@ import com.lele14.universe.modules.SpawnCommand;
 import com.lele14.universe.modules.WelcomeMessageListener;
 import com.lele14.universe.modules.guis.*;
 import com.lele14.universe.modules.teleportation.TeleportationManager;
-import com.lele14.universe.modules.teleportation.commands.TpaAccept;
-import com.lele14.universe.modules.teleportation.commands.TpaCommand;
-import com.lele14.universe.modules.teleportation.commands.TpaHereCommand;
+import com.lele14.universe.modules.teleportation.commands.*;
 import com.lele14.universe.modules.trash.TrashInventory;
 import com.lele14.universe.modules.utils.FeedCommand;
 import com.lele14.universe.modules.utils.HealCommand;
@@ -59,6 +57,10 @@ public class ModulesLoader {
         plugin.getCommand("tpahere").setExecutor(new TpaHereCommand(plugin.getConfigsManager(), teleportationManager));
         plugin.getCommand("tpahere").setTabCompleter(new TpaHereCommand(plugin.getConfigsManager(), teleportationManager));
 
-        plugin.getCommand("tpaaccept").setExecutor(new TpaAccept(plugin, plugin.getConfigsManager(), teleportationManager));
+        plugin.getCommand("tpacancel").setExecutor(new TpaCancelCommand(plugin.getConfigsManager(), teleportationManager));
+
+        plugin.getCommand("tpadeny").setExecutor(new TpaDenyCommand(plugin.getConfigsManager(), teleportationManager));
+
+        plugin.getCommand("tpaaccept").setExecutor(new TpaAcceptCommand(plugin, plugin.getConfigsManager(), teleportationManager));
     }
 }
